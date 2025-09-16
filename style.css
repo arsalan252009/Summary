@@ -1,0 +1,43 @@
+.style1{
+    font-weight: bolder;
+    font-size: xx-large;
+    cursor: pointer;
+    color: rgb(235, 10, 10);
+    background-color:beige ;
+    padding: 5PX;
+    width: 200PX;   
+}
+.style2{
+    font-size: x-large;
+    font-weight: bolder;
+    cursor: pointer;
+    color: blueviolet;
+    background-color: antiquewhite;
+    padding: 9PX;
+    width: 140PX; 
+    margin-left: 30px;
+    margin-top: 15px;
+}
+.style3{
+    font-size: larger;
+    font-weight: bolder;
+    cursor: pointer;
+    color: blue;
+    margin-left: 50px;
+    margin-top: 10px;
+    background-color: beige;
+    padding: 5PX;
+    width: 130PX; 
+}
+.style4{
+    font-size: large;
+    font-weight: bold;
+    cursor: auto;
+    margin-left: 70px;
+}
+p{
+    border-radius: 10px;
+    background-color: rgb(171, 250, 107);
+    width: 260px;
+    padding: 20px;
+}
